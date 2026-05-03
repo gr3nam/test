@@ -21,3 +21,16 @@ streamlit run multi-users-ref.py
 ## E2E 스크립트
 
 `_e2e_two_accounts.py`는 테스트 계정을 **환경 변수**로만 받습니다. 저장소에 비밀번호를 커밋하지 마세요.
+
+## 이 폴더에서 GitHub로 푸시
+
+이 디렉터리에 이미 `git init`과 첫 커밋이 되어 있을 수 있습니다. [gr3nam/test](https://github.com/gr3nam/test)가 비어 있다면:
+
+```bash
+git remote add origin https://github.com/gr3nam/test.git
+# 이미 origin이 있으면: git remote set-url origin https://github.com/gr3nam/test.git
+git branch -M main
+git push -u origin main
+```
+
+HTTPS 푸시 시 GitHub **Personal Access Token**을 비밀번호 자리에 입력하세요. SSH를 쓰는 경우 `git remote set-url origin git@github.com:gr3nam/test.git` 후 푸시합니다.
