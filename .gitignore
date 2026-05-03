@@ -1,0 +1,7 @@
+.env
+.env.*
+_e2e_accounts.json
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
